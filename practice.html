@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <title>My Webpage</title>
      <link rel="icon" type="image/.webp" href="images (2).jpeg">
+     link 
 
 <style>
 
@@ -28,8 +29,7 @@ a:hover {color: red;
 
 }
 
-body { background-image:url(images\ \(2\).jpeg) ;background-size: cover; background-repeat: no-repeat;
-    background-position: center;color:lightgrey;
+body { background-color:lightgrey;
 
 }
 
@@ -39,6 +39,62 @@ body { background-image:url(images\ \(2\).jpeg) ;background-size: cover; backgro
 
 iframe {border: 2px solid white;width: 600px;height: 400px;
 
+}
+
+header {
+  background-color: #666;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+header h1 { font-size: 36px;
+}
+
+section {
+  display: flex;
+  padding: 15px;
+}   
+section ul {
+  flex: 1;
+  margin-right: 20px;
+  background-color: #ccf8b7;
+  padding: 15px;
+}
+article {
+  flex: 4;
+  background-color: #edf0a9;
+  padding: 15px;
+}
+
+article h2 {
+  font-size: 2rem;
+}
+footer {
+  background-color: #666;
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+@media (max-width: 600px) {
+  section {
+    flex-direction: column;
+  }
+}
+
+  details {
+  border: 1px solid #565454;
+  border-radius: 5px;
+  padding: 8px 16px;
+  margin-bottom: 8px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details[open] {
+  background-color: #ff9e66d4;
 }
 
 </style>
@@ -90,7 +146,7 @@ iframe {border: 2px solid white;width: 600px;height: 400px;
      <h3>Ordered List:</h3>
 
      <ol>
-        <li>mangho</li>
+        <li>mango</li>
         <li>apple</li>
         <li>orange</li>
         <li>banana</li>
@@ -151,8 +207,124 @@ iframe {border: 2px solid white;width: 600px;height: 400px;
     <h3>Iframe:</h3>
     <iframe src="https://httpbin.org" name="abcd" ></iframe>
     <p> 
-        <a href="https://httpbin.org" target="abcd">clivck to use iframe</a>
+        <a href="https://httpbin.org" target="abcd">click to use iframe</a>
     </p>
-    
+
+    <h3>HTML Javascript:</h3>
+    <h4>button:</h4>
+    <button type="button" onclick="document.getElementById('btn').innerHTML = Date()">click to show date and time</button>
+    <p id="btn"></p>
+
+    <h3>script:</h3>
+    <p id="cgf">javascript can change style</p>
+    <script>
+        function myfunction() {
+            document.getElementById("cgf").style.color = "red";
+            document.getElementById("cgf").style.fontSize="20px";
+            document.getElementById("cgf").style.backgroundColor = "lightgray";
+        }
+    </script>
+    <button type="button" onclick="myfunction()">click to change style</button>
+
+    <h3>HTML Layout:</h3>
+    <header><h1>Fruits</h1></header>
+    <section>
+        <ul>
+            <li>mango</li>
+            <li>apple</li>
+            <li>orange</li>
+            <li>banana</li>
+        </ul>
+        
+    <article>
+        <h2>Mango</h2>
+        <p>Mango is a tropical fruit that is native to South Asia. It is known for its sweet and juicy flesh, which can be eaten fresh
+         or used in a variety of dishes, such as smoothies, desserts, and salads. </p>
+        <p>Mangoes are also rich in vitamins and minerals, making them a healthy addition to any diet.</p>
+        <h2>Apple</h2>
+        <p>Apples are a popular fruit that are grown in many parts of the world.</p>
+        <p>They are known for their crisp texture and sweet or tart flavor, depending on the variety.
+         Apples can be eaten fresh, cooked in pies and other desserts, or used to make cider and juice.</p>
+        <p> They are also a good source of fiber and vitamin C.</p>
+        <h2>Orange</h2>
+        <p>Oranges are a citrus fruit that are known for their bright color and juicy flesh.</p>
+        <p>They are a good source of vitamin C and other nutrients, and can be eaten fresh or used to make juice, marmalade, and other products.
+         Oranges are also used in cooking and baking, and their zest can be used to add flavor to dishes.</p>
+        <h2>Banana</h2>
+        <p>Bananas are a tropical fruit that are known for their sweet flavor and soft texture.</p>
+        <p>They are a good source of potassium and other nutrients.</p>
+    </article>    
+    </section>
+
+    <footer>
+        <p>Copyright &copy ; 2026 My Website</p>
+    </footer>
+
+    <h3>Detail Element:</h3>
+    <details name="fruits">
+        <summary>Mango</summary>
+        <p>Tropical fruit with sweet, juicy flesh.</p>
+    </details>
+    <details name="fruits">
+        <summary>Apple</summary>
+        <p>Crisp fruit with sweet or tart flavor.</p>
+    </details>
+    <details name="fruits">
+        <summary>Orange</summary>
+        <p>Citrus fruit with bright color and juicy flesh.</p>
+    </details>
+    <details>
+        <summary>Banana</summary>
+        <p>Tropical fruit with sweet flavor and soft texture.</p>
+    </details>  
+
+    <h3>HTML Forms:</h3>
+    <form action="/action_page.php" method="post" target="_blank" autocomplete="on" novalidate>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" value="Enter Your Name" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" value="Enter Your Email" required><br><br>
+        </fieldset>
+        <input type="submit" value="Submit">
+    </form>
+
+    <form action="/action_page.php" method="post" target="_blank" autocomplete="on" novalidate>
+        <label for="fruits">Choose a fruit:</label>
+        <select id="fruits" name="fruits" size="2" multiple required>
+            <option value="mango">Mango</option>
+            <option value="apple">Apple</option>
+            <option value="orange">Orange</option>
+            <option value="banana">Banana</option> 
+        </select>
+        <input type="submit" value="Submit">
+
+    </form> <br>
+    <form action="/action_page.php" method="post" target="_blank" autocomplete="on" novalidate>
+        <input list="vegies" name="vegies" required>
+        <datalist id="vegies">
+            <option value="Tomato">
+            <option value="Potato">
+            <option value="Onion">
+            <option value="Carrot">
+        </datalist>
+        <input type="submit" value="Submit"> 
+    </form>
+
+    <h3>HTML Video:</h3>
+    <video width="320" height="240" controls autoplay muted loop>
+        <source src="mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <h3>HTML Audio:</h3>
+    <audio controls autoplay muted loop>
+        <source src="horse.ogv" type="audio/mpeg">
+    </audio>
+
+    <h3>Youtube Iframe</h3>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/mkTZrt7xgrU?si" frameborder="0" allowfullscreen>
+    </iframe>
+
 </body>
 </html>
